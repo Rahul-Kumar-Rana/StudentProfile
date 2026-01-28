@@ -3,3 +3,5 @@ Roll Number: 001
 Branch: CSE
 Semester: 6
 Email: example@gmail.com
+Phone: 9198889382
+City: Noida
